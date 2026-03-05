@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { getEmployees } from "../api/employee";
+import { getEmployees } from "../api/employeeApi";
 import styles from "../styles/EmployeeList.module.css";
 
 function EmployeeList() {
